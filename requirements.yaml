@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For fluid, premium animations and page transitions"
+  "react-markdown": "To render markdown nicely in AI responses"
+  "remark-gfm": "GitHub Flavored Markdown plugin for react-markdown (tables, etc)"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+  "date-fns": "For formatting conversation timestamps"
+
+images:
+  - path: "artifacts/hakim-ai/public/images/hero-mesh.png"
+    description: "A very dark, moody, premium abstract gradient mesh background with deep midnight blues, subtle glowing cyan and teal light leaks, resembling artificial intelligence and neural networks. Very smooth and cinematic."
+    aspect_ratio: "16:9"
+  - path: "artifacts/hakim-ai/public/images/ai-avatar.png"
+    description: "A minimal, elegant, high-tech glowing cyan geometric logo mark representing an AI medical assistant, on a transparent background."
+    aspect_ratio: "1:1"
+
+notes:
+  - "The app defaults to a dark mode aesthetic for a premium professional feel."
+  - "Streaming text is handled manually via fetch and ReadableStream since TanStack Query mutations don't natively handle SSE."
+  - "Supports RTL text rendering automatically using dir='auto' on text containers for Arabic support."
